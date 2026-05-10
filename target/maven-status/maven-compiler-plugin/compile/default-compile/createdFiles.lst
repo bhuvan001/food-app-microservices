@@ -1,0 +1,5 @@
+com/foodapp/service/UserService.class
+com/foodapp/UserServiceApplication.class
+com/foodapp/App.class
+com/foodapp/controller/UserController.class
+com/foodapp/model/User.class
